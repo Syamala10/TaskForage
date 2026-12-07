@@ -1,25 +1,37 @@
-# TaskForage – Personal Task & Habit Tracker
+# TaskForage – Java Console-Based Task & Habit Tracker
 
-## About
-TaskForage is a Java console-based task management application developed as part of the SkillMe Java / Spring Boot Virtual Internship – Week 1.
+TaskForage is a Java console-based application designed to help users organize daily tasks, manage priorities, track habits, and maintain consistency through streak tracking.
 
-It allows users to add tasks, view tasks, and mark tasks as completed.
+The project is developed as part of the **SkillMe Java Virtual Internship**.
 
 ## Features
-- Add tasks with title and priority.
+
+### Week 1 – Task Management
+- Add new tasks.
 - View all tasks.
-- Complete tasks using task ID.
-- Automatically generate unique task IDs.
-- Display pending tasks before completed tasks.
-- Handle invalid task IDs.
-- Prevent completing an already completed task.
+- Mark tasks as completed.
+- Assign unique IDs to tasks.
+- Manage tasks using Java collections.
+
+### Week 2 – Categories, Streaks & File Storage
+- **Priority Management:** Assign LOW, MEDIUM, or HIGH priority to tasks.
+- **Task Categories:** Organize tasks by category.
+- **Task Filtering:** Filter tasks by category or priority.
+- **Habit Tracking:** Create and manage daily habits.
+- **Streak Tracking:** Track consecutive days of habit completion.
+- **Daily Completion:** Prevent duplicate completion entries on the same day.
+- **File Storage:** Save and load tasks and habits using text files.
+- **Data Persistence:** Retain application data between program executions.
+- **Error Handling:** Handle missing or invalid stored data gracefully.
 
 ## Technologies Used
+
 - Java
-- OOP
-- ArrayList
-- Scanner
-- Java Collections
+- Object-Oriented Programming (OOP)
+- Java Collections Framework
+- Java Date and Time API
+- File Handling
+- Exception Handling
 
 ## Project Structure
 
@@ -29,26 +41,56 @@ TaskForage/
 ├── src/
 │   ├── Main.java
 │   ├── Task.java
-│   └── TaskList.java
+│   ├── TaskList.java
+│   ├── Priority.java
+│   ├── Habit.java
+│   ├── HabitTracker.java
+│   └── FileStorage.java
 │
+├── .gitignore
 └── README.md
 ```
 
 ## How to Run
 
-Compile:
+1. Clone the repository:
 
 ```bash
-javac src/*.java
+git clone https://github.com/Syamala10/TaskForage.git
 ```
 
-Run:
+2. Navigate to the project directory:
 
 ```bash
-java -cp src Main
+cd TaskForage
 ```
 
-## Internship
-SkillMe – Java / Spring Boot Virtual Internship
+3. Compile the Java files:
 
-Week 1 – Tasks in the Console
+```bash
+javac -d out src/*.java
+```
+
+4. Run the application:
+
+```bash
+java -cp out Main
+```
+
+The application creates `tasks.txt` and `habits.txt` when data is saved. These files are used to retain application data between executions.
+
+## Learning Outcomes
+
+- Understanding object-oriented programming concepts.
+- Working with enums and Java collections.
+- Implementing date-based habit streak calculations.
+- Performing file reading and writing.
+- Handling exceptions and invalid data.
+- Organizing a Java project into separate classes.
+- Using Git and GitHub for version control.
+
+## Repository
+
+[GitHub – TaskForage](https://github.com/Syamala10/TaskForage)
+
+---
