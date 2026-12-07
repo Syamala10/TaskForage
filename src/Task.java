@@ -1,54 +1,61 @@
-class Task
-{
+public class Task {
+
     private int id;
     private String title;
-    private String priority;
+    private Priority priority;
+    private String category;
     private boolean completed;
 
-    Task(){
+    public Task(int id, String title, Priority priority,boolean completed, String category) {
 
+        this.id = id;
+        this.title = title;
+        this.priority = priority;
+        this.completed = completed;
+        this.category = category;
     }
-    public Task(int id,String title, String priority,boolean completed)
-    {
-        this.id=id;
-        this.title=title;
-        this.priority=priority;
-        this.completed=completed;
-    }
-    public int getId()
-    {
+
+    public int getId() {
         return id;
     }
-    public String getTitle()
-    {
+
+    public String getTitle() {
         return title;
     }
-    public String getPriority()
-    {
+
+    public Priority getPriority() {
         return priority;
     }
-    public boolean getCompleted()
-    {
+
+    public boolean getCompleted() {
         return completed;
     }
-    public void setTitle(String title)
-    {
-        this.title=title;
-    }
-    public void setPriority(String priority)
-    {
-        this.priority=priority;
-    }
-    public void setCompleted(boolean completed)
-    {
-        this.completed=completed;
-    }
-    public void markCompleted()
-    {
-        this.completed=true;
-    }
-    public boolean isCompleted()
-    {
+
+    public boolean isCompleted() {
         return completed;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public void setPriority(Priority priority) {
+        this.priority = priority;
+    }
+
+    public void setCompleted(boolean completed) {
+        this.completed = completed;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
+    }
+
+    public void markCompleted() {
+        this.completed = true;
     }
 }
